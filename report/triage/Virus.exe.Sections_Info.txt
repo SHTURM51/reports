@@ -1,0 +1,11 @@
+		00000000	00001000	00000000	00000400		Header
+0	.text	00001000	000065ef	00000400	00006600	RE	(Compiler) Code Section
+    	Entry point	00003373	00000000	00002773	00000000		
+1	.rdata	00008000	0000149a	00006a00	00001600	R	(Compiler) Read-only initialized Data Section  (MS and Borland)
+    	IAT	00008000	000002b0	00006a00	000002b0		
+    	Import	00008608	000000a0	00007008	000000a0		
+2	.data	0000a000	0002aff8	00008000	00000600	RW	(Compiler) Data Section
+3	.ndata	00035000	0002a000	00000000	00000000	RW	(Installer) Nullsoft Installer section
+4	.rsrc	0005f000	0001f270	00008600	0001f400	R	(Compiler) Resource section
+    	Resources	0005f000	0001f270	00008600	0001f270		
+				00027a00	000fb420		Overlay

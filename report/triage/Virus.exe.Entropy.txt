@@ -1,0 +1,8 @@
+Offset	Size	Entropy	Status	Name
+00000000	00000400	2.31737	not packed	Header
+00000400	00006600	6.51481	packed	Section (1) [".text"]
+00006a00	00001600	5.00708	not packed	Section (2) [".rdata"]
+00008000	00000600	4.03669	not packed	Section (3) [".data"]
+00000000	00000000	0.00000	not packed	Section (4) [".ndata"]
+00008600	0001f400	6.45342	not packed	Section (5) [".rsrc"]
+00027a00	000fb420	7.99852	packed	Overlay

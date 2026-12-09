@@ -1,0 +1,72 @@
+060f0c69	0x1c	5b6423bf	ntdll!NtWriteFile
+063afedb	0x9a	980476e5	ntdll!RtlIntegerToChar
+091b39aa		6206e716	kernel32!GetPrivateProfileSectionNamesW
+0c2b9d86	0x75	5507576a	ntdll!NtSetInformationFile
+0f3ee670		641b2c94	ntdll!RtlAllocateHeap
+11abc611	0xb4	5c289b4c	ntdll!NtCreateSection
+12e61659		790fbcb5	user32!OpenClipboard
+15c61c59		7e6356fd	oleaut32!SysStringByteLen
+15cfa92f		7e6ac75b	shell32!SHCreateItemFromParsingName
+176481a0	0xf3	f24946a2	ntdll!NtUnmapViewOfSection
+1bf09ad0		7099401c	ole32!CoInitializeEx
+1e295f10		7544791c	ntdll!RtlGetProcessHeaps
+1e67a5c0	0x63	5d8a75ac	ntdll!NtReadVirtualMemory
+26be484c	0xf6	1db04ecf	ntdll!RtlFreeHeap
+27a01f27	0xdc	207c50ff	ntdll!NtResumeThread
+2c4e3bc1	0xee	f72d709b	ntdll!RtlQueryEnvironmentVariable_U
+2f10ceed		44e954f9	kernel32!CreateDirectoryW,kernelbase!CreateDirectoryW
+31683c29	0xfa	0de1eba2	ntdll!NtDeleteFile
+31e144a2	0x8e	e22409b9	ntdll!NtReadFile
+3447b796		5f5eb9ba	?
+352e415a		5e4b9b9a	kernel32!GetPrivateProfileStringW
+3a4bdccb		51729233	ntdll!NtTerminateProcess
+40ce4b00		2b37c918	ntdll!NtProtectVirtualMemory
+428b3d27		2972d3fb	winsqlite3!sqlite3_prepare_v2
+4ede9660	0xe1	f5529cbf	ntdll!NtQueryInformationFile
+4f596f67		2430512b	crypt32!CryptStringToBinaryA
+53e777a9		381259c5	user32!CloseClipboard
+55689ec4	0x38	b967410a	ntdll!NtQueueApcThread
+56e50bd3	0xeb	bf0a5e41	ntdll!LdrLoadDll
+59345d81	0x24	7544791c	ntdll!RtlGetProcessHeaps
+62dff6a3	0xa1	0ae847e2	ntdll!NtClose
+655483eb		0e2d9193	ole32!CoSetProxyBlanket
+65e485ed		0ebd8f55	winsqlite3!sqlite3_column_bytes
+6d312c09		0688eae1	kernel32!Sleep,kernelbase!Sleep
+70c722ab	0x28	8ea85a2f	ntdll!NtSuspendThread
+7a2b92bc		11d2ccb4	ole32!CoUninitialize
+801cfdef		eb097fdf	oleaut32!SysFreeString
+814a81fd		eab70b0d	ws2_32!recv
+8a1286c8		e17b1c34	winsqlite3!sqlite3_step
+8d9cc0ff	0x9	210d4d07	ntdll!NtGetContextThread
+8fb4f672		e48d2cfe	winsqlite3!sqlite3_open
+9714deb4	0x59	047cb721	ntdll!RtlDosPathNameToNtPathName_U
+971f707b	0xab	2607a133	user32!GetForegroundWindow
+9df9d4ed	0x1e	32ffc9f8	user32!ToUnicode
+9eb542a8		f5d02cd8	kernel32!ExitProcess,kernelbase!ExitProcess
+9f1b1656		f43668a6	ntdll!RtlCharToInteger
+a028291b		cb95fb7b	?
+a3617cb0		c84882b8	ole32!CoCreateInstance
+a39be44e	0x44	3092a0a2	user32!GetWindowTextA
+a9ba5ae3		c227c857	kernel32!GlobalLock,kernelbase!GlobalLock
+ab24e3d2	0x8b	c8c42cc6	ntdll!NtOpenProcess
+ad8d893d	0x67	e4cfab72	user32!GetKeyState
+ae3584d8		c5902a38	winsqlite3!sqlite3_column_text
+b6cd868c		dde870dc	?
+bd4af1cd	0x44	2e1b7599	ntdll!NtOpenThread
+c25cc4a4	0x1e	6d2a7921	ntdll!NtSetContextThread
+c2ef0403	0x8e	11da8518	ntdll!NtQueryInformationProcess
+c6101108		adedab08	?
+c611769c		adec105c	user32!GetClipboardData
+c6249b1b		ad0121ab	kernel32!CreateProcessInternalW,kernelbase!CreateProcessInternalW
+cb1ece11		a00b3435	ntdll!LdrGetProcedureAddress
+cf7359ae	0xf	66053660	user32!GetWindowTextW
+d2c8b2cb		b975084f	kernel32!CreateThread,kernelbase!CreateThread
+dee3e900		b57a1f34	?
+e722c2ff		8c7fd853	winsqlite3!sqlite3_column_blob
+e77fe5cf	0x5d	40ede5aa	ntdll!NtMapViewOfSection
+f12bfa76		9a5644b6	?
+f151051d		9a78c391	?
+f2600ae8		998d408c	kernel32!GlobalUnlock,kernelbase!GlobalUnlock
+f6452405		9d602a65	oleaut32!SysAllocStringByteLen
+fecd7a5c		95e884ec	ws2_32!setsockopt
+ff2e43db	0x92	fa2467c8	ntdll!NtCreateFile

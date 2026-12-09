@@ -1,0 +1,7 @@
+0	KERNEL32.dll		
+1	USER32.dll		
+2	GDI32.dll		
+3	SHELL32.dll		
+4	ADVAPI32.dll		
+5	COMCTL32.dll		
+6	ole32.dll		

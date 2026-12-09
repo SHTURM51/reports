@@ -1,0 +1,14 @@
+Offset	Address	Size	Name
+00000000	00400000	00000400	Header
+	00400400	00000c00	Header (virtual)
+00000400	00401000	00006600	Section (1) [".text"]
+	00407600	00000a00	Section (1) [".text"] (virtual)
+00006a00	00408000	00001600	Section (2) [".rdata"]
+	00409600	00000a00	Section (2) [".rdata"] (virtual)
+00008000	0040a000	00000600	Section (3) [".data"]
+	0040a600	0002aa00	Section (3) [".data"] (virtual)
+00000000	00435000	00000000	Section (4) [".ndata"]
+	00435000	0002a000	Section (4) [".ndata"] (virtual)
+00008600	0045f000	0001f400	Section (5) [".rsrc"]
+	0047e400	00000c00	Section (5) [".rsrc"] (virtual)
+00027a00		000fb420	Overlay

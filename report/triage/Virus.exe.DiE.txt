@@ -1,0 +1,12 @@
+PE32
+    Operation system: Windows (95) [I386, 32-bit]
+    Linker: Microsoft Linker (6.0)
+    Compiler: Microsoft Visual C/C++ (13.10.4035) [C]
+    Language: C
+    Sign tool: Windows Authenticode (2.0) [PKCS #7, after overlay]
+    (Heur) Protection: Generic [ASLR with stripped relocs]
+    (Heur) Packer: Generic [Sections like Nullsoft Installer + Section #3 (".ndata") has wrong offset/size + Overlay high entropy]
+    Installer: Nullsoft Scriptable Install System (3.02.1) [zlib]
+    Overlay: Binary [Offset = 0x00027a00, Size = 0x000fb420]
+        Archive: Raw Deflate stream [@20h]
+        Data: NSIS data

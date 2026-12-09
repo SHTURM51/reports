@@ -1,0 +1,91 @@
+type,value,context,confidence
+sha256,26bbe6772c0f6b8b3d865aba425812faf7df9687891950ca07a9eb3d24c96dd9,NSIS dropper (volatile build),high
+md5,73a0ac5576acfaa06a0b9ac06795f2f1,NSIS dropper,high
+sha1,e2d683e21f8ff7071fa120c35eb6b1899c53de7c,NSIS dropper,high
+sha256,2379f11157ce696eefa7527937df4946437c52264db76b8360662e3fa7acf113,password-protected zip container of the dropper (not an indicator on a victim),low
+sha256,f4c9a7a78b443d2a0715bf7e4f60b9d8a6e76a176b9a649ab0f36647d11a21b0,encrypted stage blob x0[.]at/aXUm.bin 285760 B (Nov capture; the final runs served the same file, hash checked on the lab proxy),medium
+md5,ff049c0b12a3484021860d2a68c3e194,encrypted stage blob 285760 B,medium
+sha256,c2f405d7402f815d0c3fadd9a50f0bbbb1bab9aa38fe347823478a2587299448,System.dll NSIS plug-in 11776 B (Nov; likely stock plug-in),low
+domain,x0[.]at,stage download host (GET /aXUm.bin over HTTPS),high
+url,hxxps://x0[.]at/aXUm.bin,stage download 285760 B,high
+domain,www.zesk2rfq[.]lol,C2 pool core slot 1 path /zx1v/,high
+domain,www.z1p8t[.]com,C2 pool core slot 2 path /8ele/,high
+domain,www.jcim-worldwide[.]org,C2 pool core slot 3 path /ukks/,high
+domain,www.demojis[.]top,C2 pool core slot 4 path /xohn/,high
+domain,www.hotelsofaustria[.]com,C2 pool core slot 5 path /2xxr/,high
+domain,www.scovio[.]app,C2 pool core slot 6 path /rvix/,high
+domain,www.osmbilgisayar[.]com,C2 pool core slot 7 path /w7u4/,high
+domain,www.koshka[.]co[.]za,C2 pool core slot 8 path /2ewt/,high
+domain,www.yk-vip[.]com[.]cn,C2 pool core slot 9 path /g7t6/,high
+domain,www.notfunk-nord[.]de,C2 pool core slot 10 path /pw6b/,high
+domain,www.grupoacquabella[.]com[.]br,C2 pool core slot 11 path /qa3r/,high
+domain,www.siilu[.]com,C2 pool core slot 12 path /nuk6/,high
+domain,www.hitamed[.]id,C2 pool core slot 13 path /ndva/,high
+domain,www.ex4tomq4[.]com,C2 pool core slot 14 path /7bko/,high
+domain,www.yapeto-hospitality[.]fr,C2 pool core slot 15 path /7sus/,high
+domain,www.nextworkflow[.]de,C2 pool core slot 16; stored separately; path /x271/; real-C2 candidate NOT proven; user observed filler-like site,medium
+domain,www.aiiiia[.]cn,pool table idx 64 /lvqw/; contacted in run 3,medium
+domain,www.zenliving[.]xyz,pool table idx 34 /0yaj/; contacted in run 3,medium
+domain,www.qxgloyadavqvf[.]space,pool table idx 54 /x271/ (same path as nextworkflow.de); contacted in run 3,medium
+domain,www.tapepause[.]com,pool table idx 63 /e1q6/; contacted in run 3,medium
+domain,www.company[.]technology,pool table idx 21 /sgbj/; contacted in run 3,medium
+domain,www.healthline[.]com,pool table idx 49 /1oom/; legitimate site used as decoy; contacted in run 3,low
+domain,www.matlasnote[.]com,pool table idx 31 /oxpu/; contacted in run 3,medium
+domain,www.3dbangbang[.]be,pool table idx 59 /xhee/; contacted in run 3,medium
+domain,www.genro[.]dev,pool table idx 61 /abg0/; contacted in run 3,medium
+domain,www.what-4u[.]com,pool table idx 38 /vqhb/; contacted in run 3,medium
+domain,www.junitoto[.]health,pool table idx 25 /rce1/; contacted in run 3,medium
+domain,www.wugu[.]com[.]cn,pool table idx 18 /w77c/; contacted in run 3,medium
+domain,www.eveagent[.]store,pool table idx 55 /o3br/; contacted in run 3,medium
+domain,www.gnmuchiriadvocates[.]com,pool table idx 3 /qsvp/; contacted in run 3,medium
+domain,www.vipshop[.]love,pool table idx 42 /nsri/; contacted in run 3,medium
+domain,www.9966ks[.]com,pool table idx 43 /bj1j/; contacted in run 3,medium
+domain,www.vernalcarbon[.]ee,pool table idx 7 /t6o2/; contacted in run 3,medium
+domain,www.otto88[.]site,pool table idx 50 /0f7t/; contacted in run 3,medium
+domain,www.ilrisveglio[.]eu,pool table idx 30 /qns2/; contacted in run 3,medium
+domain,www.dangbei[.]com,pool table idx 56 /xyf7/; legitimate site likely used as decoy; contacted in run 3,low
+domain,www.energycyclingclub[.]ca,pool table idx 15 /lzkf/; contacted in run 3,medium
+domain,www.siteindays[.]ru,pool table idx 40 /as77/; contacted in run 3,medium
+domain,www.dvor32[.]ru,pool table idx 10 /7yzq/; contacted in run 3,medium
+domain,www.681723[.]com,pool table idx 4 /p85e/; contacted in run 3,medium
+domain,www.fastlinkhubtech[.]com,pool table idx 1 /6957/; stored only; not contacted in run 3,low
+domain,www.go-renrentiyu[.]cn,pool table idx 2 /zpqw/; stored only,low
+domain,www.kwiky[.]net,pool table idx 5 /6ylf/; stored only,low
+domain,www.aiyezhibo[.]com[.]cn,pool table idx 9 /j78d/; stored only,low
+domain,www.bungie[.]net,pool table idx 11 /hcmm/; legitimate site; stored only,low
+domain,www.aasd07[.]top,pool table idx 12 /2ziy/; stored only,low
+domain,www.phimsexsub[.]tel,pool table idx 17 /ifl3/; stored only,low
+domain,www.urbanladder[.]com,pool table idx 19 /k5g2/; legitimate site; stored only,low
+domain,www.confluxdownload[.]tech,pool table idx 20 /2a2s/; stored only,low
+domain,www.typa18[.]cn,pool table idx 22 /4aby/; stored only,low
+domain,www.pdf-rani[.]com,pool table idx 23 /xvku/; stored only,low
+domain,www.mdz9bw[.]xyz,pool table idx 24 /naj5/; stored only,low
+domain,www.lydiafc[.]com,pool table idx 26 /wg82/; stored only,low
+domain,www.yopay[.]si,pool table idx 27 /uk70/; stored only,low
+domain,www.amwb[.]cn,pool table idx 28 /3skg/; stored only,low
+domain,www.chatlotushoki[.]online,pool table idx 33 /12qr/; stored only,low
+domain,www.lisdailyvlog[.]com,pool table idx 39 /41dp/; stored only,low
+domain,www.stockfusion[.]fr,pool table idx 44 /7y7w/; stored only,low
+domain,www.felita[.]store,pool table idx 46 /whxt/; stored only,low
+domain,www.orforgilpron[.]online,pool table idx 51 /pyle/; stored only,low
+domain,www.riskplatform[.]my[.]id,pool table idx 53 /rfg1/; stored only,low
+domain,www.tehyaandlloyd[.]com,pool table idx 57 /ruv5/; stored only,low
+domain,www.it-coaching[.]hu,pool table idx 58 /614c/; stored only,low
+domain,www.mouthshut[.]com,pool table idx 60 /f119/; legitimate site; stored only,low
+domain,www.hutkr[.]com,pool table idx 62 /c882/; stored only,low
+url_pattern,POST http://www.<domain>/<[a-z0-9]{4}>/ body ^[A-Za-z0-9]{3;8}=<base64>$ length 896 or 204 (656/416 first POST),C2 beacon/report POST,high
+url_pattern,GET http://www.<domain>/<[a-z0-9]{4}>/?<name>=<132-char base64>&<token>=<value>,C2 beacon GET (two params; order fixed per domain),high
+user_agent,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.10532,C2 requests (all 237 in run 3),high
+user_agent,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0,stage download from x0[.]at only; common string,low
+file,%TEMP%\tmaz.ini,dropper write seen in runs 1-2; size/content from earlier report not re-checked,low
+file,%USERPROFILE%\paadmmes,dropper marker folder,medium
+file,%USERPROFILE%\Sopsaisana58\,dropper decoy tree (content varies),medium
+file,%TEMP%\ns*.tmp\System.dll,NSIS plug-in written by dropper (also present in benign NSIS installs),low
+process,colorcpl.exe (SysWOW64) with non-standard parent,injector host; parent varies per run,medium
+process,colorcpl.exe starting Firefox.exe ~22 s after start,runs 1 and 2,medium
+file,C:\Program Files (x86)\Citymapper\<random>.exe,"byte-identical copy of the dropper (run 4 Rchqd.exe SHA256 = dropper), created 6-9 min after start and executed (run 3 X0zj.exe by explorer), followed by a second x0.at download; names random per infection",high
+memory,E8 00 00 00 00 58 48 03 40 0B 48 83 C0 13 FF E0,stage trampoline at offset 0 of ~640 KiB region (YARA $tr),high
+memory,private RWX region 0xA0000 in 32-bit colorcpl.exe plus RW copy,role-4 stage and pristine source,medium
+memory,RWX MAPPED regions in explorer.exe with stage at +0x24000/+0x5E000,injected role-2 stage,medium
+memory,POST /xxxx/ HTTP/1.1 and Origin: http:// and dat= fragments in explorer heap,heap leftovers,low
+yara,Stage_Core_aXUm,rules/aXUm_family.yar; hits explorer 4960 and colorcpl 4244 dumps; no hits vmtoolsd 3256/8132,high
